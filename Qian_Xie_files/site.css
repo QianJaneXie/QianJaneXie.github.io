@@ -20,8 +20,8 @@
   --site-radius: 8px;
   --site-shadow: none;
   --site-font: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Noto Sans TC", "Liberation Sans", Arial, sans-serif;
-  /* Main column + title width — match legacy main.css content-holder (900px) */
-  --site-max: min(900px, calc(100vw - 2rem));
+  /* Main column + title width. Wider than the old 900px so side margins stay modest on desktop. */
+  --site-max: min(1200px, calc(100vw - 2.5rem));
   --site-section-gap: 2.75rem;
   --site-content-pad: clamp(1rem, 4vw, 1.75rem);
   /* Two text scales: main copy = main.css `p` (About, etc.); supporting = job callout, sidebar, pub. note */
@@ -118,8 +118,8 @@ body {
 }
 
 .main-frame .content-holder {
-  width: 900px;
-  max-width: calc(100% - 1.25rem);
+  width: 100%;
+  max-width: var(--site-max);
   padding: 1.75rem var(--site-content-pad) 3.5rem;
   background: #fff;
   margin-top: 0.85rem;
